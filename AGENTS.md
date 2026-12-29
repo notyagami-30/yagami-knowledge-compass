@@ -28,3 +28,7 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Project rules
+- Personalization (accent, fonts, density, card style, motion) is applied only as CSS variables and data attributes on `<html>` by `src/lib/theme.tsx`; components read tokens from `src/styles.css` and never hard-code colours. Why: the Customization Studio must restyle every screen live.
+- All screens render inside `AppShell` (`src/components/app-shell.tsx`). Why: one navigation and brand frame for every screen.
